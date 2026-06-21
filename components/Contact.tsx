@@ -56,6 +56,18 @@ export default function Contact() {
               </div>
             </a>
 
+            <a className="ct-item" href={site.facebookLink} target="_blank" rel="noopener noreferrer">
+              <div className="ci">
+                <svg viewBox="0 0 24 24" fill="var(--gold-pale)" stroke="none">
+                  <path d="M14 9h3l.5-3H14V4.5c0-.9.3-1.5 1.6-1.5H17V.3C16.7.2 15.8.1 14.8.1 12.6.1 11 1.4 11 4.1V6H8v3h3v9h3z" />
+                </svg>
+              </div>
+              <div>
+                <div className="cl">Facebook</div>
+                <div className="cv">{site.facebook}</div>
+              </div>
+            </a>
+
             <div className="ct-item">
               <div className="ci">
                 <svg viewBox="0 0 24 24" fill="none" stroke="var(--gold-pale)" strokeWidth={1.6}>
@@ -76,6 +88,9 @@ export default function Contact() {
             <input type="hidden" name="_subject" value="Nouvelle demande d'estimation — Safar Collection" />
             <input type="hidden" name="_captcha" value="false" />
             <input type="hidden" name="_template" value="table" />
+            <input type="hidden" name="_autoresponse" value="Merci pour votre demande ! L'équipe Safar Collection vous répond sous 24h." />
+            {/* Champ anti-spam (honeypot) — laissé vide volontairement */}
+            <input type="text" name="_honey" style={{ display: "none" }} tabIndex={-1} autoComplete="off" />
             <div className="frow">
               <div className="fg">
                 <label>Nom complet</label>

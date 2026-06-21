@@ -24,6 +24,11 @@ export default function Footer() {
               <circle cx="12" cy="12" r="4" />
             </svg>
           </a>
+          <a href={site.facebookLink} target="_blank" rel="noopener noreferrer" aria-label="Facebook">
+            <svg viewBox="0 0 24 24" fill="var(--gold-pale)" stroke="none">
+              <path d="M14 9h3l.5-3H14V4.5c0-.9.3-1.5 1.6-1.5H17V.3C16.7.2 15.8.1 14.8.1 12.6.1 11 1.4 11 4.1V6H8v3h3v9h3z" />
+            </svg>
+          </a>
         </div>
         <div className="copy">
           © 2026 Safar Collection — Tous droits réservés · « {site.tagline} »

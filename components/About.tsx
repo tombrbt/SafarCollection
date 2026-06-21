@@ -1,3 +1,5 @@
+import ImagePlaceholder from "./ImagePlaceholder";
+
 export default function About() {
   return (
     <section className="about" id="apropos">
@@ -45,12 +47,17 @@ export default function About() {
               </li>
             </ul>
           </div>
-          <div className="ab-visual reveal">
+          <div className="ab-col reveal">
+            <div style={{ marginBottom: 24 }}>
+              <ImagePlaceholder label="Photo de Mohammedia à venir" ratio="16 / 10" />
+            </div>
+            <div className="ab-visual">
             <div className="qt">
               « Safar Collection transforme votre bien en expérience hôtelière 5 étoiles, et gère tout
               à votre place. »
             </div>
             <div className="by">— Notre promesse aux propriétaires</div>
+            </div>
           </div>
         </div>
       </div>

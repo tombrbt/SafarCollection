@@ -4,10 +4,11 @@ import { useState } from "react";
 import Image from "next/image";
 
 const links = [
-  { href: "#piliers", label: "Pourquoi nous" },
-  { href: "#services", label: "Services" },
-  { href: "#simulateur", label: "Vos revenus" },
   { href: "#tarifs", label: "Tarifs" },
+  { href: "#simulateur", label: "Vos revenus" },
+  { href: "#services", label: "Services" },
+  { href: "#partenaires", label: "Partenaires" },
+  { href: "#faq", label: "FAQ" },
 ];
 
 export default function Header() {
